@@ -3,39 +3,63 @@
 
   - Nordhem AB har skickat exporter – JSON, CSV och Parquet
 
-  - Bygga upp scenariot
+  - Bygga upp scenariot med hjälp av powerpoint och exempel på use cases
 
-  - Mjukstarta teorin
+  - Mjukstarta teorin i powerpointen, och visa vad som ska tas upp i kursen
 
 - Del 1
 
   - Teori: Data Concepts, Data Storage, Database Basics
 
-  - Arbete: Skapa ER-diagram utifrån minimal data (JSON osv.)
+  - Arbete:
+    - Efter en genomgång av teorin så får eleverna i uppgift att skapa ett ER-diagram som ska representera datastrukturen. Som källa får eleverna en minimal modell av datan i json, parquet och CSV. Denna uppgift har som mål att göra eleverna vana vid ER-diagrams notering, och få vana av de olika datatyperna och dess syften. Målet är inte att normalisera datan än, utan att förbereda eleverna inför kommande kapitel. Uppgifterna utförs i grupper av 2-3 elever mha whiteboards
 
 - Del 2
 
-  - Teori: Enkla queries
+  - Teori: grundläggande SQL queries
 
-  - Arbete: Ställ frågor till datan med enkla queries. Svaren från databasen ska belysa problem i strukturen. Eleverna får själva testa queries mot databasen.
+  - Arbete:
+      - Eleverna får koppla upp sig till databasen och skicka SQL queries mot den för att svara på ca. 5 frågor. Resultatet av rätt query ska belysa problem som existerar i datan. Uppgifterna görs i grupper på 2-3 elever
+      - Exempel på frågor:
+        - Hur många ordrar har företaget fått in under den senaste månaden?
+        
+        - Vilka är företagets fem mest sålda produkter?
+        
+        - Hur många ordrar har returnerats och vilka är de vanligaste returorsakerna?
+        
+        - Vilka kunder har spenderat mest pengar totalt?
+        
+        - Vilken produktkategori genererar högst försäljningsintäkter?
+        
+        - Vilka produkter har lägst lagersaldo och riskerar att ta slut?
+        
+        - Hur många kunder har handlat mer än en gång?
+        
+        - Vilka ordrar har inte levererats trots att de registrerades för flera dagar sedan?
+        
+        - Finns det dubbletter, saknade värden eller felaktiga uppgifter i kundregistret? 
 
 - Del 3
 
-  - Teori: Data Integrity (Normalisering)
+  - Teori: Data Integrity (Normalisering, ACID, etc.)
 
-  - Arbete: Hitta kvalitetsfelen, Eventuellt revidera ER-diagram med bättre struktur
+  - Arbete:
+      - Eleverna får identifiera de problem som existerar i datan, med hjälp av resultaten från SQL queries i förra delen.
+      - (I mån av tid) ER-diagrammen normaliseras för att förbättra datastrukturen. Annars kommer vi gå igenom förbättringarna a ER-diagram på tavlan.
 
 - Del 4
 
   - Teori: Data context, Governance och ansvarsfull användning
 
-  - Arbete: gör en lineage-skiss med data owner och source of truth. Klassa känsliga fält och föreslå access och retention
+  - Arbete:
+      - Klassa känsliga fält med hjälp av handuppräckning, och sen göra en lineage-skiss på tavlan.
+      - (I mån av tid): låta eleverna jobba på lineage skissar i grupper på 2-3
 
 - Del 5
 
   - Teori: Data och AI
 
-  - Arbete: Kort diskussion i grupp om vad som krävs av datakvaliteten för att AI ska kunna förstå --> Bra namngivning, beskrivningar osv
+  - Arbete: Kort diskussion i hela gruppen om vad som krävs av datakvaliteten för att AI ska kunna förstå --> Bra namngivning, beskrivningar osv
 
 - Presentation
 
@@ -205,28 +229,9 @@
   - Beskrivningar & kontext: En beskrivning som anger att ett belopp är exklusive moms hjälper AI att inte misstolka värdet som ett totalbelopp inklusive moms.
 
   - Problem med AIs tolkning av data: AI analyserar försäljningsdata men tolkar en kolumn med namnet amount som antal produkter i stället för ett monetärt belopp eftersom beskrivningen saknas.
-# Detektivfrågor för kursarna att besvara med queries:
-- Hur många ordrar har företaget fått in under den senaste månaden?
 
-- Vilka är företagets fem mest sålda produkter?
 
-- Hur många ordrar har returnerats och vilka är de vanligaste returorsakerna?
-
-- Vilka kunder har spenderat mest pengar totalt?
-
-- Vilken produktkategori genererar högst försäljningsintäkter?
-
-- Vilka produkter har lägst lagersaldo och riskerar att ta slut?
-
-- Hur många kunder har handlat mer än en gång?
-
-- Vilka ordrar har inte levererats trots att de registrerades för flera dagar sedan?
-
-- Finns det dubbletter, saknade värden eller felaktiga uppgifter i kundregistret?
-
-Lägg upp på github
-
-Mer procedurella beskriviningar av uppgifterna
+##TODO
 
 Undersöka fler ämnen än vad som togs upp i originella planen
 
