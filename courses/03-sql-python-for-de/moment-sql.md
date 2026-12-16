@@ -11,10 +11,9 @@ Hur förhindrar vi dubbletter?
 Användningsområden
 Vad kan vi använda för att utföra analyser - Aggregation, group by, window function
 
-## Query organisation (jättedålig titel)
-Varför vill vi kunna dela upp en query - Användningområden.
-Hur kan vi dela upp vår query - subquery, CTE (ta upp typ temp tables osv?)
-  * subquery vs CTE
+## Common Table Expression, CTE
+Vad är en CTE och varför vill vi använda dem
+Hur skiljer dom sig från en subquery
 Best practises
 
 ## Datakvalitet - Rensning / Validering / berikning

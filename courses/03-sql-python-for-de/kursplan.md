@@ -6,7 +6,7 @@ Introduktion till kursens kärnbegrepp.
 * Data pipelines (ETL/ELT): Vad är det, varför behövs det
 
 ## Moment 2: ~0.75h
-Introduktion till mer avancerad SQL som bland annat används vid ETL/ELT och data analyser. Varva detta med att gå från “dålig/naiv” sql till bra sql utifrån de nya sakerna som man lär sig under gången.
+Introduktion till mer avancerad SQL som bland annat används i data pipelines och data analyser. Varva detta med att gå från “dålig/naiv” sql till bra sql utifrån de nya sakerna som man lär sig under gången.
 Få en intuition för vad som är bra kod. Utforska queries med hjälp av explain/explain analyse.
 
 ## Moment 3: ~0.5h
